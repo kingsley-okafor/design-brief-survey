@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design Brief Survey Form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Design Brief Survey Form</h1>
+    <p class="intro">
+      Tired of confusing project handovers or poor communication with clients?,
+      I'm building a project to simplify how clients and developers communicate.
+      Please share your thoughts below to help me get the right details.
+    </p>
+    <main>
+      <div class="form-container">
+        <form action="https://formspree.io/f/meevongy" method="POST">
+          <fieldset>
+            <legend class="section1">About You</legend>
+            <p class="role">What role do you play in developing?</p>
+            <label for="front-end"
+              ><input
+                type="radio"
+                id="front-end"
+                name="role"
+                value="front-end"
+              />Front-End</label
+            >
+            <label for="back-end"
+              ><input
+                type="radio"
+                id="back-end"
+                name="role"
+                value="back-end"
+              />Back-End</label
+            >
+            <label for="full-stack"
+              ><input
+                type="radio"
+                id="full-stack"
+                name="role"
+                value="full-stack"
+                checked
+              />Full-Stack</label
+            >
+            <hr />
+            <p class="mode-of-communication">
+              How do you currently communicate with your clients?
+            </p>
+            <label for="direct-message"
+              ><input
+                type="checkbox"
+                id="direct-message"
+                name="comm-mtd"
+                value="direct-messages"
+              />Direct Messages. e.g Whatsapp</label
+            >
+            <label for="emails"
+              ><input
+                type="checkbox"
+                id="emails"
+                name="comm-mtd"
+                value="emails"
+              />Emails</label
+            >
+            <label for="video-calls"
+              ><input
+                type="checkbox"
+                id="video-calls"
+                name="comm-mtd"
+                value="video-calls"
+              />Video Calls</label
+            >
+            <label for="pm-tools"
+              ><input
+                type="checkbox"
+                id="pm-tools"
+                name="comm-mtd"
+                value="pm-tools"
+              />Project Management Tools. e.g Trello, Sira, etc.</label
+            >
+            <hr />
+            <p class="difficulty">
+              Has communicating with clients been easy and straightforward?
+            </p>
+            <label for="yes-difficulty"
+              ><input
+                type="radio"
+                id="yes-difficulty"
+                name="difficulty"
+                value="yes"
+                checked
+              />
+              Yes</label
+            >
+            <label for="no-difficulty"
+              ><input
+                type="radio"
+                id="no-difficulty"
+                name="difficulty"
+                value="no"
+              />
+              No</label
+            >
+            <label for="roughly"
+              ><input
+                type="radio"
+                id="roughly"
+                name="difficulty"
+                value="not-so-much"
+              />
+              Not so much</label
+            >
+          </fieldset>
+          <fieldset>
+            <legend class="section2">Improvements</legend>
+            <p class="details">
+              Do you get enough information from your clients to work
+              effectively?
+            </p>
+            <label for="enough-info"
+              ><input
+                type="radio"
+                id="enough-info"
+                name="info"
+                value="yes"
+                checked
+              />
+              Yes</label
+            >
+            <label for="not-enough-info"
+              ><input
+                type="radio"
+                id="not-enough-info"
+                name="info"
+                value="no"
+              />
+              No</label
+            >
+            <label for="additional-info">
+              <textarea
+                type="text"
+                id="additional-info"
+                name="additional-info"
+                placeholder="What kind of information do you not get and why?"
+                rows="5"
+                cols="40"
+              ></textarea>
+            </label>
+            <hr />
+            <label for="suggestions"
+              >If you could change one thing about how clients sends you
+              information, what would it be?:
+              <textarea
+                type="text"
+                id="suggestions"
+                name="suggestions"
+                rows="5"
+                cols="40"
+              ></textarea>
+            </label>
+          </fieldset>
+          <fieldset>
+            <legend class="section3">UI/UX</legend>
+            <label for="images-and-icons"
+              >How do you currently receive images and icons from clients?:
+              <textarea
+                type="text"
+                id="images-and-icons"
+                name="ui-ux"
+                rows="3"
+                cols="25"
+              ></textarea>
+            </label>
+            <hr />
+            <p>Is it effective?(Are the images clear and well-defined?)</p>
+            <label for="effective"
+              ><input
+                type="radio"
+                id="effective"
+                name="effectiveness"
+                value="yes"
+              />
+              Yes</label
+            >
+            <label for="not-effective"
+              ><input
+                type="radio"
+                id="not-effective"
+                name="effectiveness"
+                value="no"
+              />
+              No</label
+            >
+            <label for="maybe-effectiveness"
+              ><input
+                type="radio"
+                id="maybe-effectiveness"
+                name="effectiveness"
+                value="not-so-much"
+              />
+              Not so much</label
+            >
+            <hr />
+            <p>What method(s) do you think would be more effective?</p>
+            <label for="file-input"
+              ><input
+                type="checkbox"
+                id="file-input"
+                name="effect-mtd"
+                value="file-upload"
+                checked
+              />
+              File Upload, through file inputs</label
+            >
+            <label for="figma-api"
+              ><input
+                type="checkbox"
+                id="figma-api"
+                name="effect-mtd"
+                value="figma-api"
+                checked
+              />
+              Direct push to your Figma's API</label
+            >
+            <p>
+              <em
+                >Note: These methods maintains the quality of the images and
+                icons</em
+              >
+            </p>
+            <hr />
+            <p>
+              Do your clients get to pick precise colors for their projects?
+            </p>
+            <label for="yes-color-picker"
+              ><input
+                type="radio"
+                id="yes-color-picker"
+                name="color-picker"
+                value="yes"
+              />
+              Yes</label
+            >
+            <label for="no-color-picker"
+              ><input
+                type="radio"
+                id="no-color-picker"
+                name="color-picker"
+                value="no"
+              />
+              No</label
+            >
+            <label for="not-needed"
+              ><input
+                type="radio"
+                id="not-needed"
+                name="color-picker"
+                value="not-needed"
+              />
+              Not needed</label
+            >
+            <hr />
+            <p>Would it be nice if they could pick specific colors?</p>
+            <label for="yes-choice"
+              ><input type="radio" id="yes-choice" name="choice" value="yes" />
+              Yes</label
+            >
+            <label for="no-choice"
+              ><input type="radio" id="no-choice" name="choice" value="no" />
+              No</label
+            >
+            <label for="maybe-choice"
+              ><input
+                type="radio"
+                id="maybe-choice"
+                name="choice"
+                value="maybe"
+              />
+              Maybe</label
+            >
+          </fieldset>
+          <fieldset>
+            <legend class="section4">Backend Communication</legend>
+            <p>What problems do you face with communicating with clients?</p>
+            <label for="backend-problem-1"
+              ><input
+                type="checkbox"
+                id="backend-problem-1"
+                name="backend-problem"
+                value="unclear-api-specs"
+              />
+              Unclear API/feature specifications</label
+            >
+            <label for="backend-problem-2"
+              ><input
+                type="checkbox"
+                id="backend-problem-2"
+                name="backend-problem"
+                value="vague-data-models"
+              />Vague database or data model requirements</label
+            >
+            <label for="backend-problem-3"
+              ><input
+                type="checkbox"
+                id="backend-problem-3"
+                name="backend-problem"
+                value="missing-performance-details"
+              />
+              Missing performance, scalability, or security details</label
+            >
+            <label for="backend-problem-4"
+              ><input
+                type="checkbox"
+                id="backend-problem-4"
+                name="backend-problem"
+                value="unclear-integration-requirements"
+              />Unclear integration, deployment, or environment
+              requirements</label
+            >
+          </fieldset>
+          <label for="general-additional-info">
+            Any additional information or comments?
+            <textarea
+              id="general-additional-info"
+              name="general-additional-info"
+              rows="4"
+              cols="40"
+              placeholder="Add any extra details or context here"
+            ></textarea>
+          </label>
+          <button type="submit">Submit</button>
+          <div id="feedback" aria-live="polite"></div>
+        </form>
+      </div>
+    </main>
+    <script>
+      const radios = document.querySelectorAll('input[name="role"]');
+      const infoOptions = document.querySelectorAll('input[name="info"]');
+      const detailsParagraph = document.querySelector(".details");
+      const additionalInfoLabel = document.querySelector(
+        'label[for="additional-info"]',
+      );
+      const feedback = document.querySelector("#feedback");
+      const form = document.querySelector("form");
+
+      function updateInfoVisibility() {
+        const noSelected = document.querySelector("#not-enough-info").checked;
+        additionalInfoLabel.style.display = noSelected ? "block" : "none";
+      }
+
+      radios.forEach((radio) => {
+        radio.addEventListener("change", () => {
+          const container = document.querySelector(".form-container");
+          if (radio.value === "full-stack") {
+            container.className = "form-container";
+          } else {
+            container.className = "form-container " + radio.value + "-selected";
+          }
+        });
+      });
+
+      infoOptions.forEach((option) => {
+        option.addEventListener("change", updateInfoVisibility);
+      });
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        feedback.textContent = "Success, thank you for your time.";
+        feedback.style.display = "block";
+      });
+
+      updateInfoVisibility();
+    </script>
+  </body>
+</html>
